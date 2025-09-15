@@ -1,0 +1,86 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+  background: linear-gradient(to bottom right, #1E88E5, #A3D900);
+  background-attachment: fixed;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  padding: 10px;
+}
+
+header img {
+  width: 400px;
+  height: auto;
+}
+
+h1 {
+  color: white;
+  font-family: cursive;
+  font-weight: bold;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 40px;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+
+th {
+  background-color: #1E88E5;
+  color: white;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"] {
+  width: 100%;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 15px;
+  background-color: #A3D900;
+  color: #1E88E5;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #1E88E5;
+  color: white;
+}
+
+.group-total {
+  background-color: #ecf0f1;
+  font-weight: bold;
+}
+
+.grand-total {
+  background-color: #dfe6e9;
+  font-weight: bold;
+}
+
+#dailySummaryTable th {
+  background-color: #A3D900;
+  color: #1E88E5;
+}
